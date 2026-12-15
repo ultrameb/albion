@@ -1,0 +1,14 @@
+{
+	"name": "albion",
+	"compatibility_date": "2025-10-08",
+	"assets": {
+		"directory": "./dist"
+	},
+	"workers_dev": false,
+	"routes": [
+		{
+			"pattern": "albionpeptide.com",
+			"custom_domain": true
+		}
+	]
+}

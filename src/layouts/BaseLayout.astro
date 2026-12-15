@@ -1,0 +1,55 @@
+---
+import BaseHead from "../components/BaseHead.astro";
+import Footer from "../components/Footer.astro";
+import Header from "../components/Header.astro";
+
+interface StyleEntry {
+	href?: string;
+	css?: string;
+}
+
+interface Props {
+	title: string;
+	description: string;
+	canonical: string;
+	ogType?: string;
+	ogImage?: string;
+	schemas?: unknown[];
+	styles?: StyleEntry[];
+	scope?: string;
+	current?: string;
+}
+
+const {
+	title,
+	description,
+	canonical,
+	ogType,
+	ogImage,
+	schemas,
+	styles,
+	scope,
+	current = "",
+} = Astro.props;
+
+const scoped = scope ? { [`data-astro-cid-${scope}`]: "" } : {};
+---
+
+<html lang="en" {...scoped}>
+	<head>
+		<BaseHead
+			title={title}
+			description={description}
+			canonical={canonical}
+			ogType={ogType}
+			ogImage={ogImage}
+			schemas={schemas}
+			styles={styles}
+		/>
+	</head>
+	<body {...scoped}>
+		<Header current={current} />
+		<slot />
+		<Footer />
+	</body>
+</html>

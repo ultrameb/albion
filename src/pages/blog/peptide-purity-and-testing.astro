@@ -1,0 +1,82 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import schema from "../../data/schema/blog-peptide-purity-and-testing.json";
+import css1 from "../../styles/blog-post.css?raw";
+
+const schemas = [schema];
+const styles = [
+	{ href: "/_astro/about.D-a5IFH4.css" },
+	{ css: css1 },
+];
+---
+
+<BaseLayout
+	title="Purity, Testing, and Labels: What a Peptide Certificate Actually Tells You"
+	description="Purity claims are only as good as the testing behind them. Here is what certificates of analysis, HPLC, and mass spectrometry can and cannot prove."
+	canonical="/blog/peptide-purity-and-testing/"
+	ogType="website"
+	ogImage="https://albionpeptide.com/blog-placeholder-1.jpg"
+	scope="bvzihdzo"
+	current="/blog"
+	schemas={schemas}
+	styles={styles}
+>
+<main data-astro-cid-bvzihdzo> <article data-astro-cid-bvzihdzo> <div class="hero-image" data-astro-cid-bvzihdzo>  </div> <div class="prose" data-astro-cid-bvzihdzo> <div class="title" data-astro-cid-bvzihdzo> <div class="date" data-astro-cid-bvzihdzo> <time datetime="2026-12-02T17:00:00.000Z"> Dec 3, 2026 </time>  </div> <h1 data-astro-cid-bvzihdzo>Purity, Testing, and Labels: What a Peptide Certificate Actually Tells You</h1> <hr data-astro-cid-bvzihdzo> </div>  <p>If you spend time around peptide discussions, you will see purity numbers: 98%, 99%, “third-party
+tested”. Those numbers are meant to signal quality, but many buyers do not know what is being measured
+or how easily the result can be misleading. A basic understanding of analytical testing helps you
+judge labels more critically.</p>
+<h2 id="what-a-certificate-of-analysis-usually-contains">What a certificate of analysis usually contains</h2>
+<p>A certificate of analysis (CoA) is a document describing test results for a specific batch. Done
+well, it should include:</p>
+<ul>
+<li>The compound name and batch or lot number.</li>
+<li>The analytical methods used.</li>
+<li>Measured purity, typically from high-performance liquid chromatography (HPLC).</li>
+<li>Identity confirmation, commonly by mass spectrometry (MS).</li>
+<li>Test dates and the name of the laboratory.</li>
+<li>Sometimes appearance, water content, or residual solvent data.</li>
+</ul>
+<p>The key word is <em>specific batch</em>. A certificate that does not reference a lot number tells you very
+little about the vial in front of you.</p>
+<h2 id="what-hplc-purity-does-and-does-not-mean">What HPLC purity does and does not mean</h2>
+<p>HPLC separates the components in a sample and estimates how much of the detected material is the
+target compound. A 98% result sounds impressive, but it is a relative figure: it describes the
+proportion of the detected signal, not the absolute amount of pure compound.</p>
+<p>Purity by HPLC also says nothing about identity. A mislabelled or different molecule can still show a
+single sharp peak. That is why mass spectrometry matters — it helps confirm the molecule’s mass, and
+in some cases its structure.</p>
+<h2 id="identity-is-the-part-people-skip">Identity is the part people skip</h2>
+<p>The most important question is not “how pure is it?” but “is it the right molecule?” Mass
+spectrometry, and ideally additional techniques such as nuclear magnetic resonance for research
+contexts, addresses identity. A CoA with purity alone is incomplete.</p>
+<h2 id="third-party-testing-is-a-phrase-not-a-standard">Third-party testing is a phrase, not a standard</h2>
+<p>“Third-party tested” can mean many things: a reputable contract laboratory, an in-house facility
+described loosely, or a document of uncertain provenance. Look for the laboratory’s name, a method
+description, and results that could in principle be verified. An independent test is only meaningful
+if the chain from vial to sample is credible.</p>
+<h2 id="sterility-endotoxin-and-contaminants">Sterility, endotoxin, and contaminants</h2>
+<p>For any product intended for injection, purity of the active compound is only one part of the safety
+picture. Sterility, endotoxin levels, and particulate contamination matter enormously and require
+specialised testing. A CoA focused on HPLC purity may say nothing about any of these. This is one
+reason why unregulated injectable products carry risks that a purity number cannot capture.</p>
+<h2 id="labels-and-legal-language">Labels and legal language</h2>
+<p>“Research use only” (RUO) is not a quality grade. It is a label stating the product is not intended
+for human or veterinary use. In some jurisdictions RUO products are legitimate laboratory reagents;
+in consumer-facing markets the phrase is often used to sidestep medicines regulation. A product can
+carry an RUO label and a glossy CoA and still be unsuitable for human use.</p>
+<h2 id="a-practical-checklist">A practical checklist</h2>
+<p>When evaluating a certificate, ask:</p>
+<ul>
+<li>Does it reference this specific batch or lot?</li>
+<li>Is identity confirmed by MS, not just purity by HPLC?</li>
+<li>Is the testing laboratory named and credible?</li>
+<li>Are sterility and endotoxin addressed if the product is injectable?</li>
+<li>Does the marketing match the legal label?</li>
+</ul>
+<p>If any of these are missing, treat the quality claim as unverified.</p>
+<p><em>This article is educational and is not medical advice.</em></p>  <p class="post-disclaimer" data-astro-cid-bvzihdzo> <em data-astro-cid-bvzihdzo>
+This article is for general education only. It is not medical advice and does not
+							recommend any substance, dose, or product. Talk to a qualified healthcare professional
+							before making health decisions.
+</em> </p> </div> </article> </main>
+</BaseLayout>
